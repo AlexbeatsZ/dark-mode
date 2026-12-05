@@ -1,0 +1,10 @@
+{
+  "name": "dark-mode",
+  "version": "2.1.4",
+  "private": true,
+  "description": "Per-site Dark Reader, filter and off modes with private configuration sync",
+  "scripts": {
+    "check": "node --check dark-mode.user.js && node --check lib/dark-mode-sync-core.js",
+    "test": "node --test tests/*.test.cjs"
+  }
+}
