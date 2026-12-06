@@ -1,6 +1,6 @@
 {
   "name": "dark-mode",
-  "version": "2.1.4",
+  "version": "2.1.5",
   "private": true,
   "description": "Per-site Dark Reader, filter and off modes with private configuration sync",
   "scripts": {

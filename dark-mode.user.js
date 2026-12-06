@@ -1,13 +1,13 @@
 // ==UserScript==
-// @name         Dark Model
-// @namespace    https://darkreader.org/
-// @version      2.1.4-dr4.9.128
+// @name         Dark Mode
+// @namespace    https://github.com/AlexbeatsZ/dark-mode
+// @version      2.1.5-dr4.9.128
 // @description  Per-site Dark Reader/filter/off controller with private ROG sync and hourly pull.
 // @author       AlexbeatsZ
 // @homepageURL  https://github.com/AlexbeatsZ/dark-mode
 // @downloadURL  https://raw.githubusercontent.com/AlexbeatsZ/dark-mode/main/dark-mode.user.js
 // @updateURL    https://raw.githubusercontent.com/AlexbeatsZ/dark-mode/main/dark-mode.user.js
-// @require      https://raw.githubusercontent.com/AlexbeatsZ/dark-mode/main/lib/dark-mode-sync-core.js?v=2.1.4
+// @require      https://raw.githubusercontent.com/AlexbeatsZ/dark-mode/main/lib/dark-mode-sync-core.js?v=2.1.5
 // @match        http://*/*
 // @match        https://*/*
 // @run-at       document-start
